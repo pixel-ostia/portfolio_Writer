@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nome Autore | Scrittore</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#090909;
+    color:#eeeeee;
+    font-family:'Inter', sans-serif;
+    line-height:1.6;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.9)),
+    url("INSERISCI_IMMAGINE_SFONDO.jpg") center/cover;
+}
+
+.hero h1{
+    font-family:'Cinzel',serif;
+    font-size:60px;
+    letter-spacing:3px;
+}
+
+.hero p{
+    margin-top:20px;
+    color:#bbb;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 30px;
+    border:1px solid #777;
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:white;
+    color:black;
+}
+
+
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+
+h2{
+    font-family:'Cinzel',serif;
+    font-size:35px;
+    margin-bottom:30px;
+}
+
+
+.about{
+    text-align:center;
+    color:#ccc;
+}
+
+
+.books{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+
+.book{
+    background:#111;
+    padding:25px;
+    border:1px solid #222;
+    transition:.3s;
+}
+
+.book:hover{
+    transform:translateY(-8px);
+    border-color:#666;
+}
+
+
+.cover{
+    height:350px;
+    background:#1b1b1b;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#666;
+    margin-bottom:20px;
+}
+
+
+.book h3{
+    font-family:'Cinzel',serif;
+    margin-bottom:10px;
+}
+
+
+.book a{
+    color:white;
+}
+
+
+.quote{
+    text-align:center;
+    font-style:italic;
+    font-size:22px;
+    color:#ccc;
+}
+
+
+.social{
+    text-align:center;
+}
+
+
+footer{
+    padding:30px;
+    text-align:center;
+    background:#050505;
+    color:#777;
+}
+
+
+@media(max-width:700px){
+
+.hero h1{
+    font-size:40px;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="hero">
+
+<h1>Nome Autore</h1>
+
+<p>
+Scrittore di sogni, caos e verità scomode.
+</p>
+
+<a class="btn" href="#libri">
+Scopri le storie
+</a>
+
+</div>
+
+</header>
+
+
+
+<section class="about">
+
+<h2>Chi sono</h2>
+
+<p>
+<!-- SCRIVI QUI LA TUA PRESENTAZIONE -->
+Scrivo per dare voce a ciò che spesso resta in silenzio.
+Storie di ragazzi che lottano, cadono e si rialzano.
+</p>
+
+</section>
+
+
+
+
+<section id="libri">
+
+<h2>Le mie storie</h2>
+
+
+<div class="books">
+
+
+<!-- COPIA QUESTO BLOCCO PER OGNI NUOVO LIBRO -->
+
+
+<div class="book">
+
+
+<div class="cover">
+
+INSERISCI COPERTINA
+
+</div>
+
+
+<h3>Titolo Libro</h3>
+
+
+<p>
+<!-- INSERISCI TRAMA QUI -->
+
+Inserisci qui la trama della tua storia.
+</p>
+
+
+<p>
+<strong>Genere:</strong>
+Fantasy / Romance / Drama
+</p>
+
+
+<p>
+<strong>Stato:</strong>
+In corso
+</p>
+
+
+<br>
+
+
+<a href="#">
+Leggi su Wattpad →
+</a>
+
+
+</div>
+
+
+
+<!-- FINE BLOCCO LIBRO -->
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+<section>
+
+<h2>Una frase dal mio mondo</h2>
+
+
+<div class="quote">
+
+"<!-- INSERISCI UNA TUA CITAZIONE QUI -->"
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section class="social">
+
+
+<h2>Seguimi</h2>
+
+
+<p>
+
+Instagram:
+<!-- INSERISCI LINK INSTAGRAM -->
+
+<br><br>
+
+
+Wattpad:
+<!-- INSERISCI LINK WATTPAD -->
+
+</p>
+
+
+</section>
+
+
+
+
+<footer>
+
+© 2026 Nome Autore  
+<br>
+Nuovi capitoli ogni domenica alle 20:30
+
+</footer>
+
+
+
+<script>
+
+
+// Animazione semplice quando si scorre
+
+const sections=document.querySelectorAll("section");
+
+
+window.addEventListener("scroll",()=>{
+
+sections.forEach(sec=>{
+
+let posizione=sec.getBoundingClientRect().top;
+
+if(posizione < window.innerHeight-100){
+
+sec.style.opacity="1";
+sec.style.transform="translateY(0)";
+
+}
+
+});
+
+});
+
+
+sections.forEach(sec=>{
+
+sec.style.opacity="0";
+sec.style.transform="translateY(30px)";
+sec.style.transition="1s";
+
+});
+
+
+</script>
+
+
+
+</body>
+</html>
